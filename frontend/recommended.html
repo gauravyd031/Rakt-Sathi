@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recommended Donors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Top 3 AI-Recommended Donors</h1>
+        <p>
+          Recommendations are ranked using blood group match, location distance, last donation date,
+          and donor availability status.
+        </p>
+
+        <form id="recommendForm" class="grid">
+          <div>
+            <label for="recommendBloodGroup">Required Blood Group</label>
+            <select id="recommendBloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div>
+            <label for="recommendCity">User Location / City</label>
+            <select id="recommendCity" class="city-select" required></select>
+          </div>
+          <div>
+            <label for="recommendAvailability">Availability</label>
+            <select id="recommendAvailability">
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Get Top 3</button>
+          </div>
+        </form>
+        <div id="recommendMessage"></div>
+      </section>
+
+      <section class="card">
+        <h2>Recommended Donors</h2>
+        <div id="recommendResults" class="result-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

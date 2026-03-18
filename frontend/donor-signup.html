@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donor Signup</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Donor Signup</h1>
+        <p>Create your donor account to login and manage your availability.</p>
+
+        <form id="donorSignupForm" class="grid">
+          <div>
+            <label for="signupName">Name</label>
+            <input id="signupName" type="text" required />
+          </div>
+          <div>
+            <label for="signupEmail">Email</label>
+            <input id="signupEmail" type="email" required />
+          </div>
+          <div>
+            <label for="signupPassword">Password</label>
+            <input id="signupPassword" type="password" minlength="6" required />
+          </div>
+          <div>
+            <label for="signupBloodGroup">Blood Group</label>
+            <select id="signupBloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div>
+            <label for="signupCity">City</label>
+            <select id="signupCity" class="city-select" required></select>
+          </div>
+          <div>
+            <label for="signupPhone">Phone Number</label>
+            <input id="signupPhone" type="text" required />
+          </div>
+          <div>
+            <label for="signupLastDonationDate">Last Donation Date</label>
+            <input id="signupLastDonationDate" type="date" required />
+          </div>
+          <div>
+            <label for="signupAvailability">Availability</label>
+            <select id="signupAvailability" required>
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Create Donor Account</button>
+          </div>
+        </form>
+        <div id="donorSignupMessage"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

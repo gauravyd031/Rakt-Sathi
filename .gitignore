@@ -1,0 +1,8 @@
+# Node modules
+backend/node_modules/
+
+# Environment variables
+backend/.env
+
+# OS files
+.DS_Store

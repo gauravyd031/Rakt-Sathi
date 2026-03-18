@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI-Based Blood Donor Finder System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero card">
+        <div>
+          <h1>AI-Based Blood Donor Finder System</h1>
+          <p>
+            This project helps users quickly find suitable blood donors during medical emergencies.
+            It uses AI-based rule ranking and blood-group compatibility logic when exact donors are unavailable.
+          </p>
+          <div class="inline-actions">
+            <a class="hero-link" href="donor-signup.html">Become a Donor</a>
+            <a class="hero-link" href="emergency.html">Post Emergency Request</a>
+          </div>
+        </div>
+        <div class="hero-side" aria-hidden="true">
+          <h3>Emergency Ready</h3>
+          <p>Fast donor search with compatibility support and availability filtering.</p>
+          <div class="hero-stats">
+            <div class="hero-pill">Compatibility Match</div>
+            <div class="hero-pill">AI Ranking</div>
+            <div class="hero-pill">Nearby Hospital Info</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Quick Actions</h2>
+        <div class="grid">
+          <a class="feature-card" href="search.html">
+            <h3>Search Donors</h3>
+            <p>Find exact or compatible blood group donors near your city.</p>
+          </a>
+          <a class="feature-card" href="recommended.html">
+            <h3>AI Recommendations</h3>
+            <p>Get top 3 ranked donors based on compatibility, distance and availability.</p>
+          </a>
+          <a class="feature-card" href="donor-login.html">
+            <h3>Donor Login</h3>
+            <p>Donors can login and update their current availability status.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Quick Donor Search</h2>
+        <form id="homeSearchForm" class="grid">
+          <div>
+            <label for="homeBloodGroup">Blood Group</label>
+            <select id="homeBloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div>
+            <label for="homeCity">City</label>
+            <select id="homeCity" class="city-select" required></select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Search Donors</button>
+          </div>
+        </form>
+        <div id="homeMessage"></div>
+        <div id="homeSearchResults" class="result-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

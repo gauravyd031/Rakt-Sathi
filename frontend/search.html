@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Donor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Search Blood Donors</h1>
+        <form id="searchForm" class="grid">
+          <div>
+            <label for="searchBloodGroup">Blood Group</label>
+            <select id="searchBloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div>
+            <label for="searchCity">City / Location</label>
+            <select id="searchCity" class="city-select" required></select>
+          </div>
+          <div>
+            <label for="searchAvailability">Availability</label>
+            <select id="searchAvailability">
+              <option value="">All</option>
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Search</button>
+          </div>
+        </form>
+        <p>Note: If exact blood group is unavailable, compatible donors are suggested automatically.</p>
+        <div id="searchMessage"></div>
+      </section>
+
+      <section class="card">
+        <h2>Available Donors</h2>
+        <div id="searchResults" class="result-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

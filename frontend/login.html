@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Admin Login</h1>
+        <p>Login required for admin dashboard and secure actions.</p>
+
+        <form id="loginForm" class="grid">
+          <div>
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" required />
+          </div>
+          <div>
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" required />
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Login</button>
+          </div>
+        </form>
+        <div id="loginMessage"></div>
+
+        <div class="inline-actions" style="margin-top: 12px">
+          <button id="goAdminBtn" type="button">Go to Admin Dashboard</button>
+          <button id="logoutBtn" type="button">Logout</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Donor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Donor Registration</h1>
+        <form id="registerForm" class="grid">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" required />
+          </div>
+          <div>
+            <label for="bloodGroup">Blood Group</label>
+            <select id="bloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div>
+            <label for="city">City / Location</label>
+            <select id="city" class="city-select" required></select>
+          </div>
+          <div>
+            <label for="phone">Phone Number</label>
+            <input id="phone" type="text" required />
+          </div>
+          <div>
+            <label for="availability">Availability</label>
+            <select id="availability" required>
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label for="lastDonationDate">Last Donation Date</label>
+            <input id="lastDonationDate" type="date" required />
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Register</button>
+          </div>
+        </form>
+        <div id="registerMessage"></div>
+      </section>
+
+      <section class="card">
+        <h2>Update Donor Availability</h2>
+        <p>Already registered? Update your availability status here.</p>
+
+        <form id="availabilityForm" class="grid">
+          <div>
+            <label for="availabilityPhone">Registered Phone Number</label>
+            <input id="availabilityPhone" type="text" required />
+          </div>
+          <div>
+            <label for="availabilityStatus">New Availability Status</label>
+            <select id="availabilityStatus" required>
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Update Status</button>
+          </div>
+        </form>
+        <div id="availabilityMessage"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

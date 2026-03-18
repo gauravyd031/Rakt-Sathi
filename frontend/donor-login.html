@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donor Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Donor Login</h1>
+        <form id="donorLoginForm" class="grid">
+          <div>
+            <label for="donorLoginEmail">Email</label>
+            <input id="donorLoginEmail" type="email" required />
+          </div>
+          <div>
+            <label for="donorLoginPassword">Password</label>
+            <input id="donorLoginPassword" type="password" required />
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Login</button>
+          </div>
+        </form>
+        <div id="donorLoginMessage"></div>
+      </section>
+
+      <section class="card" id="donorProfileCard">
+        <h2>My Donor Profile</h2>
+        <div id="donorProfileBox"><p>Login to view your profile.</p></div>
+
+        <form id="donorMyAvailabilityForm" class="grid">
+          <div>
+            <label for="donorMyAvailability">Update Availability</label>
+            <select id="donorMyAvailability">
+              <option value="Available">Available</option>
+              <option value="Not Available">Not Available</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="submit">Save Availability</button>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button type="button" id="donorLogoutBtn">Logout</button>
+          </div>
+        </form>
+        <div id="donorMyAvailabilityMessage"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

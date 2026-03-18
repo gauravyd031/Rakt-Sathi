@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar container">
+        <div class="logo">Rakt Sathi</div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="register.html">Register Donor</a>
+          <a href="donor-signup.html">Donor Signup</a>
+          <a href="donor-login.html">Donor Login</a>
+          <a href="search.html">Search Donor</a>
+          <a href="recommended.html">Recommended</a>
+          <a href="emergency.html">Emergency Request</a>
+          <a href="admin.html">Admin Dashboard</a>
+          <a href="login.html">Admin Login</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>About This Project</h1>
+        <p>
+          The AI-Based Blood Donor Finder System is built to help people quickly find blood donors
+          during emergency situations.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>How the AI Recommendation Works</h2>
+        <p>
+          This project uses a simple rule-based AI approach (not a complex ML model).
+          Each donor gets a score based on:
+        </p>
+        <ul>
+          <li><strong>Blood Group Match:</strong> Exact blood group match gets highest score.</li>
+          <li><strong>Compatibility Logic:</strong> If exact blood group is unavailable, compatible blood groups are suggested.</li>
+          <li><strong>Distance Score:</strong> Nearer donors get higher score.</li>
+          <li><strong>Availability Score:</strong> Donors with longer gap since last donation get better score.</li>
+        </ul>
+        <p><strong>Formula:</strong> score = bloodMatchScore + distanceScore + availabilityScore</p>
+      </section>
+    </main>
+
+    <footer class="footer">Compatible with Chrome, Edge, and Firefox</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
